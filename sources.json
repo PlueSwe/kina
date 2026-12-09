@@ -251,6 +251,12 @@
       "url": "https://jobs.siemens.com.cn/siemens/position/index?baseProvinceCity=%E4%B8%8A%E6%B5%B7&recruitmentType=SOCIALRECRUITMENT",
       "mode": "employer-careers-review",
       "enabled": true
+    },
+    {
+      "name": "ABL Jobs — Shanghai software engineering",
+      "url": "https://abljobs.com/jobs/china/shanghai/software-engineering/",
+      "mode": "public-review",
+      "enabled": true
     }
   ]
 }

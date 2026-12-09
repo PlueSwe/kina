@@ -1,7 +1,7 @@
 name: Update Kina Shanghai jobs
 on:
   schedule:
-    - cron: "23 4,10,16 * * *"
+    - cron: "23 4 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
       - name: Fetch and validate current listings
         run: python scripts/update_jobs.py
       - name: Check page and listing data
-        run: python -c "import json,pathlib; d=json.loads(pathlib.Path('site/jobs.json').read_text()); assert len(d['jobs']) >= 8; assert all(j.get('title') and j.get('company') and j.get('url','').startswith('https://') for j in d['jobs']); print(len(d['jobs']), 'valid jobs')"
+        run: python -c "import json,pathlib; d=json.loads(pathlib.Path('site/jobs.json').read_text()); assert len(d['jobs']) >= 8; assert len({j['url'] for j in d['jobs']}) == len(d['jobs']); assert all(j.get('title') and j.get('company') and j.get('url','').startswith('https://') for j in d['jobs']); print(len(d['jobs']), 'valid jobs')"
       - name: Commit refreshed job list
         run: |
           git config user.name github-actions[bot]
