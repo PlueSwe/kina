@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:39:19+01:00",
+  "updated_at": "2026-12-09T12:41:10+00:00",
   "count": 18,
   "sources_checked": [
     "ChinaJob Shanghai listings",
@@ -29,6 +29,30 @@
       "published": "Apr 16, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=LvrJXO7oOOa7wTf4Dx&p=12"
+    },
+    {
+      "id": "smartshanghai-22708",
+      "title": "AI-Native Interaction Architecture Development Engineer",
+      "company": "Future Form",
+      "role": "AI / algoritmer",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "",
+      "source": "SmartShanghai",
+      "url": "https://www.smartshanghai.com/jobs/it-and-web/22708"
+    },
+    {
+      "id": "smartshanghai-22706",
+      "title": "Multimodal Interactive Facial Expression Generation Algorithm Researcher",
+      "company": "Future Form",
+      "role": "AI / algoritmer",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "",
+      "source": "SmartShanghai",
+      "url": "https://www.smartshanghai.com/jobs/it-and-web/22706"
     },
     {
       "id": "chinajob-AMXYep7qLegU1kGQ1V",
@@ -197,30 +221,6 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=9GUDQ3f5TD0YijeTJX&p=1"
-    },
-    {
-      "id": "smartshanghai-22708",
-      "title": "AI-Native Interaction Architecture Development Engineer",
-      "company": "Future Form",
-      "role": "AI / algoritmer",
-      "english": "maybe",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "",
-      "source": "SmartShanghai",
-      "url": "https://www.smartshanghai.com/jobs/it-and-web/22708"
-    },
-    {
-      "id": "smartshanghai-22706",
-      "title": "Multimodal Interactive Facial Expression Generation Algorithm Researcher",
-      "company": "Future Form",
-      "role": "AI / algoritmer",
-      "english": "maybe",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "",
-      "source": "SmartShanghai",
-      "url": "https://www.smartshanghai.com/jobs/it-and-web/22706"
     }
   ]
 }
