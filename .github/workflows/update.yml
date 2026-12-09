@@ -1,5 +1,13 @@
 name: Update Kina Shanghai jobs
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update.yml"
+      - "scripts/update_jobs.py"
+      - "curated_jobs.json"
+      - "sources.json"
+      - "site/index.html"
   schedule:
     - cron: "23 4 * * *"
   workflow_dispatch:
