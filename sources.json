@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {"name":"ChinaJob","url":"https://www.chinajob.com/job/index.php?l=Shanghai&m=s","mode":"automatic","enabled":true},
+    {"name":"SmartShanghai Jobs","url":"https://www.smartshanghai.com/jobs/list/","mode":"automatic","enabled":true},
+    {"name":"eChinacities","url":"https://jobs.echinacities.com/q-Shanghai-Software-jobs.html","mode":"public-review","enabled":true},
+    {"name":"HiredChina","url":"https://cn.hiredchina.com/jobs","mode":"public-review","enabled":true},
+    {"name":"LinkedIn","url":"https://www.linkedin.com/jobs/search/?keywords=IT&location=Shanghai%2C%20China","mode":"manual-account-limited","enabled":true},
+    {"name":"BOSS直聘","url":"https://www.zhipin.com/","mode":"manual-account-limited","enabled":true},
+    {"name":"Liepin","url":"https://www.liepin.com/","mode":"manual-account-limited","enabled":true},
+    {"name":"Zhaopin","url":"https://www.zhaopin.com/","mode":"manual-account-limited","enabled":true},
+    {"name":"51job","url":"https://www.51job.com/","mode":"manual-account-limited","enabled":true},
+    {"name":"SwedCham China","url":"https://www.swedcham.cn/","mode":"manual-member-limited","enabled":true},
+    {"name":"Business Sweden","url":"https://www.business-sweden.com/","mode":"manual-employer-review","enabled":true},
+    {"name":"Shanghai Government Jobs","url":"https://english.shanghai.gov.cn/en-JobOpportunities/index.html","mode":"public-review","enabled":true},
+    {"name":"Scania Careers","url":"https://www.scania.com/careers/","mode":"employer-careers-review","enabled":true},
+    {"name":"Ericsson Careers","url":"https://jobs.ericsson.com/","mode":"employer-careers-review","enabled":true},
+    {"name":"ABB Careers","url":"https://careers.abb/global/en","mode":"employer-careers-review","enabled":true},
+    {"name":"Atlas Copco Careers","url":"https://www.atlascopcogroup.com/en/careers","mode":"employer-careers-review","enabled":true},
+    {"name":"SKF Careers","url":"https://www.skf.com/group/careers","mode":"employer-careers-review","enabled":true},
+    {"name":"IKEA Careers","url":"https://www.ikea.com/global/en/our-business/working-at-ikea/","mode":"employer-careers-review","enabled":true},
+    {"name":"Volvo Cars Careers","url":"https://career.volvocars.com/","mode":"employer-careers-review","enabled":true}
+  ]
+}
