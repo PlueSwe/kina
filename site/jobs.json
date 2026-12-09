@@ -1,11 +1,33 @@
 {
   "updated_at": "2026-12-09T12:41:10+00:00",
-  "count": 18,
+  "count": 28,
   "sources_checked": [
     "ChinaJob Shanghai listings",
-    "SmartShanghai Jobs"
+    "SmartShanghai Jobs",
+    "Michael Page",
+    "Randstad",
+    "Workstream Careers",
+    "Microsoft Careers",
+    "Elekta Careers",
+    "The Trade Desk Careers",
+    "Scantrust Careers",
+    "Amazon Jobs"
   ],
   "jobs": [
+    {
+      "id": "amazon-10577128",
+      "title": "Senior Partner Solution Architect, Partner Solutions",
+      "company": "Amazon",
+      "role": "Arkitektur",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "",
+      "source": "Amazon Jobs",
+      "url": "https://www.amazon.jobs/en/jobs/10577128/senior-partner-solution-architect-partner-solutions",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
     {
       "id": "chinajob-RXf79FlxBOdP2gqc5q",
       "title": "Local IT Support Assistant (Freelance/On-Demand) (J2600480)",
@@ -31,6 +53,50 @@
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=LvrJXO7oOOa7wTf4Dx&p=12"
     },
     {
+      "id": "randstad-90M0153702",
+      "title": "Senior Software Engineer",
+      "company": "Confidential global retail and e-commerce client",
+      "role": "Utveckling",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "5 dagar sedan",
+      "closes_on": "2027-01-31",
+      "source": "Randstad",
+      "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/senior-software-engineer_shanghai_90M0153702_20173_EN/",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "elekta-R2026-0958",
+      "title": "Software Development Engineer",
+      "company": "Elekta",
+      "role": "Utveckling",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "30+ dagar sedan",
+      "closes_on": "2026-12-31",
+      "source": "Elekta Careers",
+      "url": "https://elekta.wd3.myworkdayjobs.com/en-US/Elekta_Careers/job/Software-Development-Engineer_R2026-0958-1",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "michaelpage-JN-072026-7063819",
+      "title": "IT Business Analyst APAC - FMCG",
+      "company": "FMCG company (confidential)",
+      "role": "IT-analys",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "På plats",
+      "published": "Jul 2026",
+      "source": "Michael Page",
+      "url": "https://www.michaelpage.com.cn/en/job-detail/it-business-analyst-apac-fmcg/ref/jn-072026-7063819",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
       "id": "smartshanghai-22708",
       "title": "AI-Native Interaction Architecture Development Engineer",
       "company": "Future Form",
@@ -53,6 +119,34 @@
       "published": "",
       "source": "SmartShanghai",
       "url": "https://www.smartshanghai.com/jobs/it-and-web/22706"
+    },
+    {
+      "id": "microsoft-1970393557073387",
+      "title": "Senior Software Engineer (IC3 Data Platform)",
+      "company": "Microsoft",
+      "role": "Plattform / data",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Hybrid",
+      "published": "",
+      "source": "Microsoft Careers",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557073387?hl=en",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "michaelpage-JN-032026-6969429",
+      "title": "Digital IT Director",
+      "company": "MNC FMCG company (confidential)",
+      "role": "IT-ledning / digitalisering",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "På plats",
+      "published": "Mar 2026",
+      "source": "Michael Page",
+      "url": "https://www.michaelpage.com.cn/en/job-detail/digital-it-director/ref/jn-032026-6969429",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
     },
     {
       "id": "chinajob-AMXYep7qLegU1kGQ1V",
@@ -221,6 +315,62 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=9GUDQ3f5TD0YijeTJX&p=1"
+    },
+    {
+      "id": "scantrust-deployment-engineer-shanghai",
+      "title": "Deployment Engineer",
+      "company": "Scantrust",
+      "role": "Implementation / IT-drift",
+      "english": "maybe",
+      "mandarin": "no",
+      "work_mode": "Flexibel (kontor/distans)",
+      "published": "",
+      "source": "Scantrust Careers",
+      "url": "https://www.scantrust.com/job-postings/",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "thetradedesk-5310375007",
+      "title": "Sr Software Engineer – High Performance Computing",
+      "company": "The Trade Desk",
+      "role": "Utveckling / HPC",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "",
+      "source": "The Trade Desk Careers",
+      "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5310375007",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "michaelpage-JN-072026-7072808",
+      "title": "IT ops/infra Lead - Trading Company",
+      "company": "Trading & Research Company",
+      "role": "IT-drift / infrastruktur",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "På plats",
+      "published": "Jul 2026",
+      "source": "Michael Page",
+      "url": "https://www.michaelpage.com.cn/en/job-detail/it-opsinfra-lead-trading-company/ref/jn-072026-7072808",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
+    },
+    {
+      "id": "workstream-6279364004",
+      "title": "Senior Software Engineer",
+      "company": "Workstream",
+      "role": "Utveckling",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Hybrid · 1 dag/vecka på kontoret",
+      "published": "",
+      "source": "Workstream Careers",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6279364004",
+      "checked_at": "2026-12-09",
+      "application_status": "öppen"
     }
   ]
 }

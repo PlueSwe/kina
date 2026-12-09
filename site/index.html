@@ -26,7 +26,28 @@ th button{border:0;background:transparent;color:inherit;font:inherit;font-weight
 <li><a href="https://www.skf.com/group/careers">SKF Careers</a> · arbetsgivarsida</li>
 <li><a href="https://www.ikea.com/global/en/our-business/working-at-ikea/">IKEA Careers</a> · arbetsgivarsida</li>
 <li><a href="https://career.volvocars.com/">Volvo Cars Careers</a> · arbetsgivarsida</li>
-</ul><p class="small">Daglig automatisk uppdatering via GitHub Actions.</p></section></main>
+<li><a href="https://www.efinancialcareers.com/jobs-China-Shanghai">eFinancialCareers</a> · finansteknik, manuell kontroll</li>
+<li><a href="https://www.glassdoor.com/Job/shanghai-it-jobs-SRCH_IL.0,8_IC2417090_KO9,11.htm">Glassdoor</a> · upptäckt, verifiera hos arbetsgivaren</li>
+<li><a href="https://cn.indeed.com/jobs?q=IT&amp;l=Shanghai">Indeed China</a> · upptäckt, verifiera hos arbetsgivaren</li>
+<li><a href="https://www.laowaicareer.com/search/jobs/Other">LaowaiCareer</a> · expat-annonser, manuell kontroll</li>
+<li><a href="https://www.expat.com/en/jobs/asia/china/shanghai/">Expat.com</a> · manuell kontroll</li>
+<li><a href="https://www.lagou.com/">拉勾招聘 (Lagou)</a> · konto/manuell sökning</li>
+<li><a href="https://maimai.cn/">脉脉 (Maimai)</a> · konto/manuell sökning</li>
+<li><a href="https://www.robertwalters.cn/jobs.html">Robert Walters China</a> · rekryteringssökning</li>
+<li><a href="https://www.michaelpage.com.cn/en/jobs/it/shanghai">Michael Page China</a> · rekryteringssökning</li>
+<li><a href="https://www.hays.cn/en/job-search">Hays China</a> · rekryteringssökning</li>
+<li><a href="https://www.kornferry.com/careers">Korn Ferry</a> · executive search</li>
+<li><a href="https://www.spencerstuart.com/what-we-do/functional-roles/technology-officer">Spencer Stuart</a> · executive search</li>
+<li><a href="https://www.europeanchamber.com.cn/en/job_opportunities">European Chamber of Commerce in China</a> · medlems-/manuell källa</li>
+<li><a href="https://jobs.apple.com/en-us/search?location=china-CHN&amp;team=IS%26T-IS%26T">Apple Careers</a> · arbetsgivarsida</li>
+<li><a href="https://careers.microsoft.com/v2/global/en/home.html">Microsoft Careers</a> · arbetsgivarsida</li>
+<li><a href="https://www.amazon.jobs/en/locations/shanghai-china">Amazon Careers</a> · arbetsgivarsida</li>
+<li><a href="https://jobs.sap.com/search/?q=&amp;locationsearch=Shanghai">SAP Careers</a> · arbetsgivarsida</li>
+<li><a href="https://www.randstad.cn/en/jobs/">Randstad China</a> · rekryteringssökning</li>
+<li><a href="https://job-boards.greenhouse.io/workstream/">Workstream Careers</a> · arbetsgivarsida</li>
+<li><a href="https://elekta.wd3.myworkdayjobs.com/en-US/Elekta_Careers">Elekta Careers</a> · arbetsgivarsida</li>
+<li><a href="https://job-boards.greenhouse.io/thetradedesk/">The Trade Desk Careers</a> · arbetsgivarsida</li>
+</ul><p class="small">Offentliga Kina- och expatkällor uppdateras automatiskt; konto- och medlemskällor samt enskilda rekryterarannonser kräver manuell kontroll.</p></section></main>
 <script>
 const labels={yes:'Ja',maybe:'Kanske',no:'Nej'};function dot(v,label){const x=labels[v]||'Kanske';return `<span class="dot ${v==='yes'?'yes':v==='no'?'no':'maybe'}" title="${label}: ${x}" aria-label="${label}: ${x}"><i></i><span>${label}: ${x}</span></span>`}function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function row(j){return `<tr><td><details><summary class="title">${esc(j.title)}</summary><div>${esc(j.role)} · ${esc(j.source)} · publicerad ${esc(j.published||'datum saknas')} · ${esc(j.work_mode||'Arbetsform okänd')}</div></details></td><td class="role">${esc(j.role)}</td><td class="company">${esc(j.company)}</td><td>${dot(j.english,'EN')}</td><td>${dot(j.mandarin,'CN')}</td><td><a class="job-link" href="${esc(j.url)}" target="_blank" rel="noopener">Visa annons ↗</a></td></tr>`}function card(j){return `<article class="mobile-card"><details><summary><div class="card-main"><div><span class="title">${esc(j.title)}</span><div class="card-company">${esc(j.company)}</div></div><div class="card-dots">${dot(j.english,'EN')}</div><div class="card-dots">${dot(j.mandarin,'CN')}</div></div></summary><dl class="card-details"><div><dt>Roll</dt><dd>${esc(j.role)}</dd></div><div><dt>Källa</dt><dd>${esc(j.source)}</dd></div><div><dt>Publicerad</dt><dd>${esc(j.published||'Okänt')}</dd></div><div><dt>Arbetsform</dt><dd>${esc(j.work_mode||'Okänd')}</dd></div><div class="full"><a class="card-link" href="${esc(j.url)}" target="_blank" rel="noopener">Visa annons ↗</a></div></dl></details></article>`}fetch('jobs.json?'+Date.now()).then(r=>r.json()).then(d=>{const jobs=d.jobs||[];document.getElementById('stats').textContent=`${jobs.length} annonser · uppdaterad ${new Date(d.updated_at).toLocaleString('sv-SE',{dateStyle:'medium',timeStyle:'short'})}`;document.getElementById('desktop').innerHTML=`<table><thead><tr><th><button data-sort="title">Tjänst ↕</button></th><th><button data-sort="role">Roll ↕</button></th><th><button data-sort="company">Företag ↕</button></th><th><button data-sort="english">EN ↕</button></th><th><button data-sort="mandarin">CN ↕</button></th><th>Länk</th></tr></thead><tbody>${jobs.map(row).join('')}</tbody></table>`;document.getElementById('mobile').innerHTML=jobs.map(card).join('');document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{const k=b.dataset.sort;const order=b.dataset.order==='asc'?'desc':'asc';b.dataset.order=order;jobs.sort((a,c)=>String(a[k]||'').localeCompare(String(c[k]||''),'sv',{numeric:true})*(order==='asc'?1:-1));document.querySelector('#desktop tbody').innerHTML=jobs.map(row).join('');document.getElementById('mobile').innerHTML=jobs.map(card).join('')})}).catch(()=>{document.getElementById('stats').textContent='Kunde inte läsa annonslistan. Försök igen senare.'});
 </script></body></html>

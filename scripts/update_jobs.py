@@ -99,6 +99,14 @@ def main():
     if len(found) < 8:
         raise RuntimeError(f"Only {len(found)} eligible ads found; preserving previous page data")
     previous = {j.get("id"): j for j in prior.get("jobs", [])}
+    # Keep manually verified records from independent sources when the two public
+    # feeds refresh. They must not disappear merely because those feeds do not
+    # contain them. A maintainer removes them after checking that the source has
+    # closed the original listing.
+    automatic_sources = {"ChinaJob", "SmartShanghai"}
+    for job in previous.values():
+        if job.get("source") not in automatic_sources:
+            found.setdefault(job.get("id"), job)
     # Keep manual records until the corresponding automated source sees them or confirms closure.
     for job in found.values():
         old = previous.get(job["id"], {})
