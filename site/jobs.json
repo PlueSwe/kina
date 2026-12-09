@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T12:28:41+00:00",
-  "count": 21,
+  "updated_at": "2026-12-09T13:34:42+01:00",
+  "count": 18,
   "sources_checked": [
     "ChinaJob Shanghai listings",
     "SmartShanghai Jobs"
@@ -19,30 +19,6 @@
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=RXf79FlxBOdP2gqc5q&p=12"
     },
     {
-      "id": "chinajob-b5jzJDt2REPwf6OPx2",
-      "title": "AI Solution Manager (J2600723)",
-      "company": "Chinajob",
-      "role": "IT / teknik",
-      "english": "maybe",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "Jun 01, 2026",
-      "source": "ChinaJob",
-      "url": "https://www.chinajob.com/job/job-detail.php?jobid=b5jzJDt2REPwf6OPx2&p=9"
-    },
-    {
-      "id": "chinajob-XPlrmtexg1pzgmHBcR",
-      "title": "AI Voice Director (English) (J2601251)",
-      "company": "Chinajob",
-      "role": "AI / språkdata",
-      "english": "maybe",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "Sep 24, 2026",
-      "source": "ChinaJob",
-      "url": "https://www.chinajob.com/job/job-detail.php?jobid=XPlrmtexg1pzgmHBcR&p=4"
-    },
-    {
       "id": "chinajob-LvrJXO7oOOa7wTf4Dx",
       "title": "IT Coordinator (J2600456)",
       "company": "Chinajob",
@@ -53,18 +29,6 @@
       "published": "Apr 16, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=LvrJXO7oOOa7wTf4Dx&p=12"
-    },
-    {
-      "id": "chinajob-PNsJzrjqpiYKPeHiPT",
-      "title": "Native English Game Localization / AI Translation Evaluator (J2601063)",
-      "company": "Kallos Trans",
-      "role": "IT / teknik",
-      "english": "yes",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "Aug 12, 2026",
-      "source": "ChinaJob",
-      "url": "https://www.chinajob.com/job/job-detail.php?jobid=PNsJzrjqpiYKPeHiPT&p=6"
     },
     {
       "id": "chinajob-AMXYep7qLegU1kGQ1V",

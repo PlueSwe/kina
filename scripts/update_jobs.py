@@ -10,7 +10,7 @@ DATA = ROOT / "site" / "jobs.json"
 CHINAJOB = "https://www.chinajob.com/job/index.php?l=Shanghai&m=s&p={}"
 SMART = "https://www.smartshanghai.com/jobs/list/?page={}"
 HEADERS = {"User-Agent": "KinaShanghaiJobs/1.0 (+https://techcareer.se/kina/)"}
-TECH = re.compile(r"software|algorithm|data |\bAI\b|devops|cyber|\bSOC\b|digital system|cloud|\bIT\b|robot|scenario test|model training|connectivity", re.I)
+TECH = re.compile(r"software|algorithm|data |\bAI\b|devops|cyber|\bSOC\b|digital system|cloud|\bIT\b|robot|scenario test|model training|connectivity", re.I)`r`nNON_IT = re.compile(r"solution manager|voice director|locali[sz]ation|translator|translation evaluator|marketing|sales|business development", re.I)`r`n`r`ndef role_from_title(title):`r`n    t = title.lower()`r`n    if re.search(r"devops|cloud|platform|infrastructure", t): return "Plattform / DevOps"`r`n    if re.search(r"cyber|security|\\bsoc\\b", t): return "Cybersäkerhet"`r`n    if re.search(r"data|analyst|model training|evaluation", t): return "Data / analys"`r`n    if re.search(r"test|\\bqa\\b", t): return "Test / QA"`r`n    if re.search(r"robot|algorithm|\\bai\\b", t): return "AI / algoritmer"`r`n    if re.search(r"it support|it coordinator", t): return "Support / IT-drift"`r`n    if re.search(r"software|developer|development|connectivity", t): return "Utveckling"`r`n    return "IT / teknik"
 
 def language_fit(text):
     t = text.lower()
@@ -38,7 +38,7 @@ def collect_chinajob():
             main = card.select_one(".cj-job-item-left[onclick]")
             if not title_el or not main: continue
             title = title_el.get_text(" ", strip=True)
-            if not TECH.search(title): continue
+            if not TECH.search(title) or NON_IT.search(title): continue
             post = card.select_one(".job-post")
             company = post.get_text(" ", strip=True).split(" by ", 1)[-1] if post else "ChinaJob"
             loc = card.select_one(".cj-icon-location")
@@ -51,7 +51,7 @@ def collect_chinajob():
             if not ident: continue
             date_match = re.search(r"Posted on ([A-Z][a-z]+ \d{1,2}, \d{4})", post.get_text(" ", strip=True) if post else "")
             en, cn = language_fit(title)
-            job = {"id":"chinajob-"+ident.group(1),"title":title,"company":company,"role":"IT / teknik","english":en,"mandarin":cn,"work_mode":"Okänd","published":date_match.group(1) if date_match else "","source":"ChinaJob","url":url}
+            job = {"id":"chinajob-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":en,"mandarin":cn,"work_mode":"Okänd","published":date_match.group(1) if date_match else "","source":"ChinaJob","url":url}
             # Read original ad text; mark only explicit language requirements.
             try:
                 detail = BeautifulSoup(get(url), "html.parser").get_text(" ", strip=True)
@@ -72,7 +72,7 @@ def collect_smartshanghai():
             url = urljoin("https://www.smartshanghai.com", a.get("href", ""))
             ident = re.search(r"/(\d+)$", url)
             if not ident: continue
-            found["smartshanghai-"+ident.group(1)] = {"id":"smartshanghai-"+ident.group(1),"title":title,"company":"Se originalannons","role":"IT / teknik","english":"maybe","mandarin":"maybe","work_mode":"Okänd","published":"","source":"SmartShanghai","url":url}
+            found["smartshanghai-"+ident.group(1)] = {"id":"smartshanghai-"+ident.group(1),"title":title,"company":"Se originalannons","role":role_from_title(title),"english":"maybe","mandarin":"maybe","work_mode":"Okänd","published":"","source":"SmartShanghai","url":url}
     return found
 
 def main():
@@ -96,3 +96,4 @@ def main():
     print(f"Updated {len(found)} open Shanghai IT ads")
 
 if __name__ == "__main__": main()
+
