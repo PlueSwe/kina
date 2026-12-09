@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T21:06:50+00:00",
-  "count": 211,
+  "updated_at": "2026-12-09T21:09:37+00:00",
+  "count": 212,
   "sources_checked": [
     "ABB Careers",
     "AMD Careers",
@@ -242,9 +242,9 @@
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200686514-3715/devops-sre-engineer",
       "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "language_evidence": "Conversational and written English proficiency",
-      "verification": "Källan kunde inte nås; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "apple-200681954",
@@ -875,7 +875,7 @@
     },
     {
       "url": "https://www.michaelpage.com.cn/en/job-detail/application-engineer-app-support/ref/jn-082026-7075582",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "Confidential banking company",
       "id": "michaelpage-JN-082026-7075582",
       "checked_at": "2026-12-09",
@@ -887,7 +887,7 @@
       "english": "yes",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "randstad-90M0154079",
@@ -918,8 +918,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/sap-fico-lead/ref/jn-092026-7099672",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "randstad-90M0153943",
@@ -983,8 +983,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/gaojihouduankaifagongchengshi/ref/jn-112026-7153668",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "randstad-90M0153948",
@@ -1032,8 +1032,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/digital-solution-director/ref/jn-062026-7039990",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "randstad-90M0153087",
@@ -1378,8 +1378,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/it-business-analyst-apac-fmcg/ref/jn-072026-7063819",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "smartshanghai-22708",
@@ -1671,8 +1671,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/application-supportomssap-sd%EF%BC%89外资消费品/ref/jn-112026-7140269?lang=en",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "hays-head-infrastructure-director-2026",
@@ -1716,8 +1716,8 @@
       "source": "LinkedIn / Hays",
       "url": "https://cn.linkedin.com/jobs/view/retail-it-project-manager-at-hays-4496265735",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "michaelpage-jn-022024-6320825",
@@ -1731,8 +1731,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/job-detail/software-engineer%EF%BC%88wfh/ref/jn-022024-6320825?lang=en",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "michaelpage-jn-032025-6684669",
@@ -1746,8 +1746,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/software-engineer-foreign-automation-vision-company/ref/jn-032025-6684669",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "michaelpage-jn-052026-7021956",
@@ -1761,8 +1761,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/enterprisedigital-architect-digital-application/ref/jn-052026-7021956",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "efinancialcareers-23340099",
@@ -1813,6 +1813,21 @@
       "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
+      "id": "logitech-sr-software-engineer-frontend-4485037711",
+      "title": "Sr. Software Engineer | Front-end (Contractor)",
+      "company": "Logitech",
+      "role": "Utveckling",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "Okänt",
+      "published": "",
+      "source": "LinkedIn",
+      "url": "https://cn.linkedin.com/jobs/view/sr-software-engineer-front-end-contractor-at-%E7%BD%97%E6%8A%80%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4485037711",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+    },
+    {
       "id": "microsoft-1970393557046969",
       "title": "Principal Software Engineer - CoreAI",
       "company": "Microsoft",
@@ -1855,8 +1870,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/digital-it-director/ref/jn-032026-6969429",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "molex-software-engineer-4438776882",
@@ -1870,8 +1885,8 @@
       "source": "LinkedIn",
       "url": "https://cn.linkedin.com/jobs/view/software-engineer-at-molex-4438776882",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Engineer--Infrastructure-Service_R412456-1",
@@ -1891,7 +1906,7 @@
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/associate-staff-engineer-qa-at-nagarro-4498485712",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "Nagarro",
       "id": "linkedin-4498485712",
       "checked_at": "2026-12-09",
@@ -1903,7 +1918,7 @@
       "english": "yes",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2030709",
@@ -3035,7 +3050,7 @@
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/full-stack-software-engineer-at-stefanini-north-america-and-apac-4488123809",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "Stefanini North America and APAC",
       "id": "linkedin-4488123809",
       "checked_at": "2026-12-09",
@@ -3047,7 +3062,7 @@
       "english": "yes",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "straumann-senior-software-engineer-java",
@@ -3091,8 +3106,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/it-opsinfra-lead-trading-company/ref/jn-072026-7072808",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 403; försöker igen nästa körning"
     },
     {
       "id": "traveloka-mj000477",
