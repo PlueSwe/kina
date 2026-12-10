@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T07:09:53+00:00",
-  "count": 246,
+  "updated_at": "2026-12-10T07:16:01+00:00",
+  "count": 244,
   "sources_checked": [
     "ABB Careers",
     "AMD Careers",
@@ -54,7 +54,6 @@
     "Snowflake Careers",
     "Sony Careers / 51job",
     "Straumann Careers",
-    "SwedCham Job Portal",
     "The Trade Desk Careers",
     "Traveloka Careers",
     "WeRide Careers",
@@ -237,10 +236,10 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685600/ase-observability-sre-shanghai-tech-lead",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan kunde inte nås; försöker igen nästa körning"
     },
     {
       "id": "apple-200677835-3715",
@@ -1631,10 +1630,10 @@
     },
     {
       "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Shanghai-Shanghai-China/Software-Engineer---Future-Computing-Prototyping-Studio_3171279-1",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "company": "HP",
       "id": "hp-3171279",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "2026-11-29",
       "source": "HP Careers",
@@ -1644,7 +1643,7 @@
       "work_mode": "Okänd",
       "mandarin": "maybe",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "intel-JR0286123",
@@ -1673,10 +1672,10 @@
       "published": "2026-12-08",
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "intel-JR0289345",
@@ -1771,10 +1770,10 @@
       "published": "2026-06-03",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210752655",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan kunde inte nås; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "jpmc-210752658",
@@ -1837,11 +1836,11 @@
       "published": "2026-10-09",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210738356",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Fluency in English is specified; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan kunde inte nås; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "kla-2639809",
@@ -2016,27 +2015,11 @@
       "published": "2026-12-09",
       "source": "Logitech Careers",
       "url": "https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Shanghai-China/Sr-Software-Engineer--Cloud-_148913",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Fluent written English is explicitly required; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
-    },
-    {
-      "id": "logitech-sr-software-engineer-frontend-4485037711",
-      "title": "Sr. Software Engineer | Front-end (Contractor)",
-      "company": "Logitech",
-      "role": "Utveckling",
-      "english": "yes",
-      "mandarin": "maybe",
-      "work_mode": "Okänt",
-      "published": "",
-      "source": "LinkedIn",
-      "url": "https://cn.linkedin.com/jobs/view/sr-software-engineer-front-end-contractor-at-%E7%BD%97%E6%8A%80%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4485037711",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
-      "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "microsoft-1970393557046969",
@@ -2105,10 +2088,10 @@
     },
     {
       "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Engineer--Infrastructure-Service_R412456-1",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "company": "MSD",
       "id": "msd-R412456",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Plattform",
       "published": "2026-11-10",
       "source": "MSD Careers",
@@ -2118,7 +2101,7 @@
       "work_mode": "Okänd",
       "mandarin": "maybe",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/associate-staff-engineer-qa-at-nagarro-4498485712",
@@ -2148,10 +2131,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/AI-infrastructure-Engineer_JR2030709-1",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2030657",
@@ -2164,10 +2147,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/Applied-AI-Engineer---New-College-Grad-2027_JR2030657",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2030658",
@@ -2180,10 +2163,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-AI-Agent-Test-Development-Engineer--SDET_JR2030658",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2031015",
@@ -2196,11 +2179,11 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-CUDA-Test-Development-Software-Engineer--SDET_JR2031015",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Excellent English communication is listed as an advantage; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2022340",
@@ -2213,11 +2196,11 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-Software-Engineer--AV-Infra_JR2022340",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Fluent spoken and written English explicitly required; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2026681",
@@ -2230,11 +2213,11 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Humanoid-Robotics_JR2026681-1",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Clear communication including English is requested; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2022066",
@@ -2247,11 +2230,11 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Lateral-Planning---Autonomous-Vehicles_JR2022066",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "English communication skills explicitly requested; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2029178",
@@ -2264,11 +2247,11 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Networking-and-Virtualization_JR2029178",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Proficient in English listening, speaking, reading, and writing; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2030951",
@@ -2281,10 +2264,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Senior-System-Software-Engineer--CPU_JR2030951",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2019913",
@@ -2297,10 +2280,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineer--AI-and-DL-Kernel-Libraries_JR2019913",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2027701",
@@ -3581,10 +3564,10 @@
       "published": "",
       "source": "Siemens Careers",
       "url": "https://jobs.siemens.com.cn/siemens/position/detail?positionId=6b18d4555643cc5f6a5a0fef&recruitmentType=SOCIALRECRUITMENT",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan kunde inte nås; försöker igen nästa körning"
     },
     {
       "id": "siemenshealthineers-6aa3a2447280da28da0799dd",
@@ -3741,10 +3724,10 @@
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/full-stack-software-engineer-at-stefanini-north-america-and-apac-4488123809",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "company": "Stefanini North America and APAC",
       "id": "linkedin-4488123809",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "2026-12-02",
       "source": "LinkedIn",
@@ -3754,7 +3737,7 @@
       "work_mode": "Okänd",
       "mandarin": "maybe",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "straumann-senior-software-engineer-java",
@@ -3771,23 +3754,6 @@
       "application_status": "öppen",
       "swedish": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
-    },
-    {
-      "id": "swedcham-chinese-language-business-experience-program",
-      "title": "Chinese Language & Business Experience Program",
-      "company": "SwedCham-listed employer",
-      "role": "IT / teknik",
-      "english": "yes",
-      "mandarin": "maybe",
-      "swedish": "yes",
-      "work_mode": "Okänd",
-      "published": "",
-      "source": "SwedCham Job Portal",
-      "url": "https://www.swedcham.cn/jobs/chinese-language-business-experience-program",
-      "application_status": "öppen",
-      "checked_at": "2026-12-10",
-      "language_evidence": "Annonsen anger: Chinese Language & Business Experience Program | Swedish Chamber of Commerce China Skip to main content Search Search Enter th",
-      "verification": "Nylig annons på SwedCham Job Portal; originaltexten kräver svenska."
     },
     {
       "id": "thetradedesk-5310375007",
@@ -3816,10 +3782,10 @@
       "published": "Jul 2026",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/it-opsinfra-lead-trading-company/ref/jn-072026-7072808",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "traveloka-mj000477",
