@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T21:24:18+00:00",
-  "count": 212,
+  "updated_at": "2026-12-10T04:35:04+00:00",
+  "count": 211,
   "sources_checked": [
     "ABB Careers",
     "AMD Careers",
@@ -104,7 +104,7 @@
       "published": "2026-12-01",
       "source": "Advantest Careers",
       "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001233531100",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -119,7 +119,7 @@
       "published": "",
       "source": "HiredChina",
       "url": "https://www.hiredchina.com/en/job/java_developer_1489367848143",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -134,7 +134,7 @@
       "published": "",
       "source": "HiredChina",
       "url": "https://www.hiredchina.com/en/job/9a0f0fda-bc01-410d-bf25-245b74d51ddc",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -149,7 +149,7 @@
       "published": "2026-12-03",
       "source": "Amazon Jobs",
       "url": "https://www.amazon.jobs/en/jobs/10619811/it-support-engineer-rivr",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i kravlistan; globalt distribuerat team med Zurich och Austin.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -165,7 +165,7 @@
       "published": "2026-12-03",
       "source": "Ambarella Careers",
       "url": "https://ambarella.wd108.myworkdayjobs.com/en-US/ambarella/job/China-Shanghai/Sr-System-Software-Engineer_JR100324",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -180,7 +180,7 @@
       "published": "2026-12-07",
       "source": "AMD Careers",
       "url": "https://careers.amd.com/careers-home/jobs/96121?lang=en-us",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -195,7 +195,7 @@
       "published": "2026-12-07",
       "source": "AMD Careers",
       "url": "https://careers.amd.com/careers-home/jobs/96116?lang=en-us",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -210,9 +210,9 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685600/ase-observability-sre-shanghai-tech-lead",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
-      "verification": "Källan kunde inte nås; försöker igen nästa körning"
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "apple-200677835-3715",
@@ -225,7 +225,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200677835-3715/data-center-engineer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -241,7 +241,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200686514-3715/devops-sre-engineer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Conversational and written English proficiency",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -257,7 +257,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200681954-3715/engineering-manager-ase-data-services",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -272,7 +272,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200694243-3715/forward-deployed-software-engineer-platforms-engineering?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -287,7 +287,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200686517-3715/java-backend-engineer-retail",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -303,7 +303,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/zh-cn/details/200697202-3715/machine-learning-engineer-ai-search-knowledge-platform?team=MLAI",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "English-language listing",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -319,7 +319,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685348-3715/sap-basis-infra-engineer?team=CORSV",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -334,7 +334,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200690938-3715/senior-cloud-engineer-wallet-payments-and-commerce",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -350,7 +350,7 @@
       "published": "2026-11-30",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200677823-3715/senior-data-and-applied-ai-engineer-core-data-intelligence",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -365,7 +365,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685601/senior-data-services-sre-ase-databases?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -380,7 +380,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685576-3715/senior-engineering-manager-apple-data-platform",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -395,7 +395,7 @@
       "published": "2026-12-02",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200682872-3715/senior-product-data-scientist-icloud",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -410,7 +410,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200677858-3715/senior-site-reliability-engineer-ase-icloud?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -425,7 +425,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200688112-3715/senior-software-engineer-apple-pay-cryptography-services",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -441,7 +441,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685612-3715/senior-software-engineer-ase-data-services?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -456,7 +456,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200684414-3715/senior-software-engineer-business-technology-solutions",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -471,7 +471,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200688111-3715/senior-software-platform-engineer-apple-pay?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "English-language listing",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -487,7 +487,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685607/senior-sre-software-engineer-ase-compute",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -502,7 +502,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200681914-3715/senior-sre-software-engineer-software-developer-platform",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -517,7 +517,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200677850-3715/service-reliability-engineer-edge-services",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -532,7 +532,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200684365/site-reliability-engineer-enterprise-technology-services",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -547,7 +547,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200696469/software-engineer-data-solutions-is-t-ai-data-platforms",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -562,7 +562,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200694682-3715/software-engineer-data-ai-data-platforms?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -577,7 +577,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200678901-3715/software-engineer-reliability-engineering-is-t-ai-data-platforms?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -592,7 +592,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200693338-3715/software-engineer-apple-pay-wallet-payments-and-commerce",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -608,7 +608,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685583-3715/software-engineer-cloud-services-engineering",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -624,7 +624,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200680564-3715/software-engineer-traffic-ase",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -639,7 +639,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200696582-3715/software-engineer-data-services-is-t-ai-data-platforms",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -655,7 +655,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200698668-3715/software-engineer-is-t-ai-data-platforms?team=CORSV",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "English-language listing",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -671,7 +671,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200688133-3715/software-performance-engineer-wallet-payments-commerce?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "English-language listing",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -687,7 +687,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/zh-cn/details/200677279-3715/sre-engineer?team=CORSV",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -703,7 +703,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685602-3715/sre-software-engineering-manager-ase-compute?team=SFTWR",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -718,7 +718,7 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200685578-3715/staff-software-engineer-apple-data-platform",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -733,7 +733,7 @@
       "published": "",
       "source": "Arm Careers",
       "url": "https://careers.arm.com/job/shanghai/ai-software-engineer-ai-software-solution/33099/100996071312",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -748,7 +748,7 @@
       "published": "",
       "source": "Arm Careers",
       "url": "https://careers.arm.com/en/job/shanghai/automotive-ai-solutions-engineer-automotive-ai-solutions/33099/102499461264",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -763,7 +763,7 @@
       "published": "",
       "source": "Arm Careers",
       "url": "https://careers.arm.com/en/job/shanghai/robotics-ai-solutions-engineer-robotics-ai-solutions/33099/103103002448",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -778,7 +778,7 @@
       "published": "2026-12-02",
       "source": "Arm Careers",
       "url": "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -793,7 +793,7 @@
       "published": "2026-12-07",
       "source": "ASM Careers",
       "url": "https://www.asm.com/open-vacancies/field-software-engineer-4922984101?gh_jid=4922984101",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -808,7 +808,7 @@
       "published": "Apr 22, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=RXf79FlxBOdP2gqc5q&p=12",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -823,7 +823,7 @@
       "published": "",
       "source": "Bosch Careers",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163873316-ai-model-quantize-and-deployment-engineer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Krav: kunna läsa engelska chipmanualer och kommunicera muntligt; Mandarin anges inte.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -840,8 +840,8 @@
       "source": "Cadence Careers",
       "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/SHANGHAI/ML-AI-Software-Engineer_R53040",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "cargill-338538",
@@ -854,7 +854,7 @@
       "published": "",
       "source": "Cargill Careers",
       "url": "https://careers.cargill.com/en/job/shanghai/software-engineer-anh/23251/104083183248",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -869,7 +869,7 @@
       "published": "Apr 16, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=LvrJXO7oOOa7wTf4Dx&p=12",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -878,7 +878,7 @@
       "application_status": "öppen",
       "company": "Confidential banking company",
       "id": "michaelpage-JN-082026-7075582",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Applikationssupport",
       "published": "",
       "source": "Michael Page",
@@ -900,7 +900,7 @@
       "published": "2026-11-19",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/lead-ai-engineer_shanghai_90M0154079_20347_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2027-02-16",
       "language_evidence": "English as a professional working language explicitly required; no people-management duties stated",
@@ -917,7 +917,7 @@
       "published": "2026-09",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/sap-fico-lead/ref/jn-092026-7099672",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -932,7 +932,7 @@
       "published": "2026-11-18",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/jobs/senior-ai-engineer-scientific-agent_shanghai_90M0153943_20289_CN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2027-02-15",
       "language_evidence": "No explicit candidate language requirement stated",
@@ -949,7 +949,7 @@
       "published": "2026-11-03",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/ai-infra-ji-chu-she-shi-gong-cheng-shi-gpuzhi-suan-ji-qun-fang-xiang_shanghai_90M0153583_20280_CN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2027-01-31",
       "language_evidence": "No explicit candidate language requirement stated",
@@ -967,7 +967,7 @@
       "closes_on": "2027-01-31",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/senior-software-engineer_shanghai_90M0153702_20173_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -982,7 +982,7 @@
       "published": "2026-11",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/gaojihouduankaifagongchengshi/ref/jn-112026-7153668",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -997,7 +997,7 @@
       "published": "2026-11-18",
       "source": "Randstad",
       "url": "https://www.randstad.cn/en/jobs/ying-yu-aibian-ma-zhi-neng-gong-cheng-shi-fullstack-engineerharness_shanghai_90M0153948_20400_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2027-02-15",
       "language_evidence": "English appears in the role title; no candidate language requirements are stated",
@@ -1014,7 +1014,7 @@
       "published": "2026-11-18",
       "source": "Randstad",
       "url": "https://www.randstad.cn/en/jobs/llm-engineerying-yu-da-yu-yan-mo-xing-gong-cheng-shi_shanghai_90M0153947_20399_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2027-02-15",
       "language_evidence": "English appears in the job title describing the LLM focus; no candidate language requirements are stated",
@@ -1031,7 +1031,7 @@
       "published": "2026-06",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/digital-solution-director/ref/jn-062026-7039990",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1046,7 +1046,7 @@
       "published": "2026-09-21",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/jobs/aigong-cheng-shi_shanghai_90M0153087_19797_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "closes_on": "2026-12-19",
       "language_evidence": "No explicit language requirement stated",
@@ -1080,7 +1080,7 @@
       "application_status": "öppen",
       "id": "coupang-8225027",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8225027/ads-quality-global-ranking-senior-staff-machine-learning-engineer-i/?gh_jid=8225027",
       "english": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1096,7 +1096,7 @@
       "application_status": "öppen",
       "id": "coupang-8438926",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8438926/ads-quality-senior-staff-machine-learning-engineer-i/?gh_jid=8438926",
       "english": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1112,7 +1112,7 @@
       "application_status": "öppen",
       "id": "coupang-8221841",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8221841/growth-marketing-sr-staff-back-end-engineer/?gh_jid=8221841",
       "english": "yes",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1128,7 +1128,7 @@
       "application_status": "öppen",
       "id": "coupang-8461840",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8461840/instant-commerce-pmo-staff-technical-program-manager/?gh_jid=8461840",
       "english": "yes",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1144,7 +1144,7 @@
       "application_status": "öppen",
       "id": "coupang-8242187",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8242187/staff-back-end-engineer-genai-creative/",
       "english": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1160,7 +1160,7 @@
       "application_status": "öppen",
       "id": "coupang-8370373",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/8370373/staff-front-end-engineer-l6-1-instant-commerce-web-engineering/?gh_jid=8370373",
       "english": "yes",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1176,7 +1176,7 @@
       "application_status": "öppen",
       "id": "coupang-7227610",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.coupang.jobs/en/jobs/7227610/tech-infra-engineer/",
       "english": "yes",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1191,7 +1191,7 @@
       "company": "Detection Technology",
       "application_status": "öppen",
       "english": "yes",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "source": "Detection Technology Careers",
       "mandarin": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1206,7 +1206,7 @@
       "company": "DNV",
       "application_status": "öppen",
       "english": "yes",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "source": "DNV Careers",
       "mandarin": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1223,8 +1223,8 @@
       "source": "DXC Technology Careers",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/CHN---SHANGHAI/Analyst-II-Software-Engineering_51596078",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "dxc-51596121",
@@ -1238,8 +1238,8 @@
       "source": "DXC Technology Careers",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/CHN---SHANGHAI/Sr-Analyst-Software-Engineering_51596121",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "eclipse-data-systems-team-lead-8578319002",
@@ -1252,7 +1252,7 @@
       "published": "",
       "source": "Eclipse Trading Careers",
       "url": "https://job-boards.greenhouse.io/eclipsetrading/jobs/8578319002",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1261,7 +1261,7 @@
       "application_status": "öppen",
       "company": "Eclipse Trading",
       "id": "eclipse-24685861",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "2026-12-03",
       "source": "Eclipse Trading Careers",
@@ -1277,7 +1277,7 @@
       "application_status": "öppen",
       "company": "Eclipse Trading",
       "id": "eclipse-24685861",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "2026-12-03",
       "source": "eFinancialCareers",
@@ -1315,7 +1315,7 @@
       "published": "",
       "source": "Eclipse Trading Careers",
       "url": "https://job-boards.greenhouse.io/eclipsetrading/jobs/8461791002",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1330,7 +1330,7 @@
       "published": "2026-12-03",
       "source": "Electronic Arts Careers",
       "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-II/216148",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1345,7 +1345,7 @@
       "published": "2026-12-03",
       "source": "Electronic Arts Careers",
       "url": "https://jobs.ea.com/en_US/careers/JobDetail/Platform-Software-Engineer-Experimentation-and-Analytics/216499",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Strong English communication skills for international meetings and documentation; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1377,7 +1377,7 @@
       "published": "Jul 2026",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/it-business-analyst-apac-fmcg/ref/jn-072026-7063819",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1392,7 +1392,7 @@
       "published": "",
       "source": "SmartShanghai",
       "url": "https://www.smartshanghai.com/jobs/it-and-web/22708",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1407,7 +1407,7 @@
       "published": "",
       "source": "SmartShanghai",
       "url": "https://www.smartshanghai.com/jobs/it-and-web/22706",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1422,7 +1422,7 @@
       "published": "",
       "source": "Google Careers",
       "url": "https://www.google.com/about/careers/applications/jobs/results/95046224276529862-software-engineering-intern-summer-2027",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Google anger att engelska krävs för internship-programmet; ansökningsfönstret står som öppet till 31 december.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1438,14 +1438,14 @@
       "application_status": "öppen",
       "id": "grab-744000164501801",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "url": "https://www.grab.careers/en/jobs/744000164501801/lead-data-infrastructure-engineer/",
       "english": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Shanghai-Shanghai-China/Software-Engineer---Future-Computing-Prototyping-Studio_3171279-1",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "HP",
       "id": "hp-3171279",
       "checked_at": "2026-12-09",
@@ -1457,7 +1457,7 @@
       "english": "maybe",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "intel-JR0286123",
@@ -1471,8 +1471,8 @@
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Development-Engineer_JR0286123",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "intel-JR0289837",
@@ -1486,8 +1486,8 @@
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "intel-JR0289345",
@@ -1501,9 +1501,9 @@
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/external/job/PRC-Shanghai/Platform-I-O-and-Sensor-Software-Engineer_JR0289345-1",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Excellent written and verbal English communication skills required; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "source": "Intel Careers",
@@ -1514,11 +1514,11 @@
       "published": "2026-12-08",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Debug-Software-Engineer_JR0289339",
       "title": "System Debug Software Engineer",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "Intel",
       "work_mode": "On-site",
       "id": "intel-JR0289339",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "intel-JR0289346",
@@ -1532,8 +1532,8 @@
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Firmware-Engineer_JR0289346",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "hiredchina-irobot-fullstack-1539933444096",
@@ -1546,7 +1546,7 @@
       "published": "",
       "source": "HiredChina",
       "url": "https://www.hiredchina.com/en/job/__1539933444096",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1561,7 +1561,7 @@
       "published": "2026-10-09",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210754241",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Fluent English is listed as preferred; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1577,7 +1577,7 @@
       "published": "2026-06-03",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210752655",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1592,7 +1592,7 @@
       "published": "2026-06-03",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210752658",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Professional working proficiency in English is specified; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1608,7 +1608,7 @@
       "published": "2026-10-26",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803732",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Fluent English is required as a working language; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1624,7 +1624,7 @@
       "published": "2026-10-16",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210630654",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1639,7 +1639,7 @@
       "published": "2026-10-09",
       "source": "JPMorganChase Careers",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210738356",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Fluency in English is specified; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1670,7 +1670,7 @@
       "published": "",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/application-supportomssap-sd%EF%BC%89外资消费品/ref/jn-112026-7140269?lang=en",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1716,8 +1716,8 @@
       "source": "LinkedIn / Hays",
       "url": "https://cn.linkedin.com/jobs/view/retail-it-project-manager-at-hays-4496265735",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "michaelpage-jn-022024-6320825",
@@ -1730,7 +1730,7 @@
       "published": "",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/job-detail/software-engineer%EF%BC%88wfh/ref/jn-022024-6320825?lang=en",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1745,7 +1745,7 @@
       "published": "",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/software-engineer-foreign-automation-vision-company/ref/jn-032025-6684669",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1760,7 +1760,7 @@
       "published": "",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/enterprisedigital-architect-digital-application/ref/jn-052026-7021956",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1791,7 +1791,7 @@
       "published": "2026-11-10",
       "source": "Kong Careers (Ashby)",
       "url": "https://jobs.ashbyhq.com/kong/2783b811-0cf8-4883-a8ea-fdf28b2f6327/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel; annonsen kräver god muntlig/skriftlig kommunikation och arbete med distribuerat team.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -1808,23 +1808,8 @@
       "source": "Logitech Careers",
       "url": "https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Shanghai-China/Sr-Software-Engineer--Cloud-_148913",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "language_evidence": "Fluent written English is explicitly required; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
-    },
-    {
-      "id": "logitech-sr-software-engineer-frontend-4485037711",
-      "title": "Sr. Software Engineer | Front-end (Contractor)",
-      "company": "Logitech",
-      "role": "Utveckling",
-      "english": "yes",
-      "mandarin": "maybe",
-      "work_mode": "Okänt",
-      "published": "",
-      "source": "LinkedIn",
-      "url": "https://cn.linkedin.com/jobs/view/sr-software-engineer-front-end-contractor-at-%E7%BD%97%E6%8A%80%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4485037711",
-      "checked_at": "2026-12-09",
       "application_status": "okänd",
+      "language_evidence": "Fluent written English is explicitly required; Mandarin not stated",
       "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
@@ -1869,7 +1854,7 @@
       "published": "Mar 2026",
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/digital-it-director/ref/jn-032026-6969429",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -1884,13 +1869,13 @@
       "published": "",
       "source": "LinkedIn",
       "url": "https://cn.linkedin.com/jobs/view/software-engineer-at-molex-4438776882",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Engineer--Infrastructure-Service_R412456-1",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "MSD",
       "id": "msd-R412456",
       "checked_at": "2026-12-09",
@@ -1902,11 +1887,11 @@
       "english": "yes",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/associate-staff-engineer-qa-at-nagarro-4498485712",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "company": "Nagarro",
       "id": "linkedin-4498485712",
       "checked_at": "2026-12-09",
@@ -1918,7 +1903,7 @@
       "english": "yes",
       "work_mode": "Okänd",
       "mandarin": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2030709",
@@ -1932,8 +1917,8 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/AI-infrastructure-Engineer_JR2030709-1",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2030657",
@@ -1947,8 +1932,8 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/China-Shanghai/Applied-AI-Engineer---New-College-Grad-2027_JR2030657",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2030658",
@@ -1962,8 +1947,8 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-AI-Agent-Test-Development-Engineer--SDET_JR2030658",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2031015",
@@ -1977,9 +1962,9 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-CUDA-Test-Development-Software-Engineer--SDET_JR2031015",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Excellent English communication is listed as an advantage; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2022340",
@@ -1993,9 +1978,9 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-Software-Engineer--AV-Infra_JR2022340",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Fluent spoken and written English explicitly required; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2026681",
@@ -2009,9 +1994,9 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Humanoid-Robotics_JR2026681-1",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Clear communication including English is requested; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2022066",
@@ -2025,9 +2010,9 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Lateral-Planning---Autonomous-Vehicles_JR2022066",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "English communication skills explicitly requested; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2029178",
@@ -2041,9 +2026,9 @@
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Networking-and-Virtualization_JR2029178",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Proficient in English listening, speaking, reading, and writing; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2030951",
@@ -2109,7 +2094,7 @@
     {
       "source": "Optiver Careers",
       "role": "Utveckling",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "yes",
       "published": "",
@@ -2124,7 +2109,7 @@
     {
       "source": "Optiver Careers",
       "role": "AI / algoritmer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "yes",
       "published": "",
@@ -2139,7 +2124,7 @@
     {
       "source": "Optiver Careers",
       "role": "Utveckling",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "yes",
       "published": "",
@@ -2154,7 +2139,7 @@
     {
       "source": "Optiver Careers",
       "role": "AI / algoritmer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "maybe",
       "published": "",
@@ -2169,7 +2154,7 @@
     {
       "source": "Optiver Careers",
       "role": "AI / algoritmer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "maybe",
       "published": "",
@@ -2192,14 +2177,14 @@
       "published": "2026-08-18",
       "source": "Optiver Careers",
       "url": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-6/?gh_jid=8725507002",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "source": "Optiver Careers",
       "role": "Plattform / DevOps",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "maybe",
       "published": "",
@@ -2214,7 +2199,7 @@
     {
       "source": "Optiver Careers",
       "role": "AI / algoritmer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "maybe",
       "published": "",
@@ -2237,14 +2222,14 @@
       "published": "",
       "source": "Optiver Careers",
       "url": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-7/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "source": "Optiver Careers",
       "role": "Utveckling",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "mandarin": "maybe",
       "english": "maybe",
       "published": "",
@@ -2267,7 +2252,7 @@
       "published": "",
       "source": "Optiver Careers",
       "url": "https://www.optiver.com/join-us/jobs/technology/shanghai/senior-software-engineer-8/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -2283,8 +2268,8 @@
       "source": "Qualcomm Careers (LinkedIn)",
       "url": "https://cn.linkedin.com/jobs/view/ai-sdk-software-engineer-at-qualcomm-4462974213",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "qualcomm-4417893261",
@@ -2298,8 +2283,8 @@
       "source": "Qualcomm Careers (LinkedIn)",
       "url": "https://cn.linkedin.com/jobs/view/genai-software-engineer-at-qualcomm-4417893261",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "qualcomm-4436807296",
@@ -2313,9 +2298,9 @@
       "source": "Qualcomm Careers (LinkedIn)",
       "url": "https://cn.linkedin.com/jobs/view/senior-android-xr-software-engineer-%E2%80%93-ar-glasses-data-systems-shanghai-china-at-qualcomm-4436807296",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "language_evidence": "Strong written and verbal English proficiency explicitly required; Mandarin not stated",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "randstad-90M0153593",
@@ -2328,7 +2313,7 @@
       "published": "2026-12-04",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/aiji-qun-wang-luo-gong-cheng-shi_shanghai_90M0153593_20174_CN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2345,13 +2330,13 @@
       "work_mode": "okänt",
       "id": "randstad-90M0154460",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "title": "Android Engineer",
       "id": "randstad-90M0153321",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "company": "Randstad client",
       "english": "maybe",
@@ -2366,7 +2351,7 @@
     {
       "title": "Automation Test Engineer",
       "id": "randstad-90M0153240",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Test / QA",
       "company": "Randstad client",
       "language_evidence": "Excellent spoken and written English required",
@@ -2390,7 +2375,7 @@
       "published": "2026-12-09",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/data-engineer_shanghai_90M0154456_20456_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2406,7 +2391,7 @@
       "published": "2026-12-02",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/gpu-fu-wu-qi-yu-xi-tong-gong-cheng-zhuan-jia_shanghai_90M0153594_20281_CN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2422,7 +2407,7 @@
       "published": "2026-10-30",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/en/jobs/xin-xi-an-quan-gong-cheng-shi_shanghai_90M0153899_20257_CN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2439,7 +2424,7 @@
       "work_mode": "okänt",
       "id": "randstad-90M0153320",
       "mandarin": "maybe",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
@@ -2453,7 +2438,7 @@
       "published": "2026-12-04",
       "source": "Randstad",
       "url": "https://cn-lb-prod.prd.bluexcn.randstad.cn/jobs/software-engineer-java-developer_shanghai_90M0154414_20536_EN/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2469,7 +2454,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/8380055/qa-engineer-unpublished-r-d-product-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2485,7 +2470,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/8302342/senior-software-engineer-tools-unpublished-r-d-product-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2501,7 +2486,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/7271179/software-engineer-gameplay-unpublished-r-d-product-contract-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2517,7 +2502,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/7786020/software-engineer-services-unpublished-r-d-product-contract-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2533,7 +2518,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/7015284/staff-software-engineer-client-wild-rift-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen; rollen samarbetar med flera globala/teamfunktioner.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2549,7 +2534,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/8279634/staff-software-engineer-gameplay-unpublished-r-d-product-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2565,7 +2550,7 @@
       "published": "",
       "source": "Riot Games Careers",
       "url": "https://www.riotgames.com/en/work-with-us/job/4519009/staff-software-engineer-services-unpublished-r-d-product-shanghai-china",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Ingen uttrycklig språkregel i annonsen; annonsen finns på engelska och kinesiska.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2581,7 +2566,7 @@
       "published": "2026-11-18",
       "source": "SAP Careers",
       "url": "https://jobs.sap.com/en/jobs/744000161438899/sap-china-ixp-intern-ai-application-developer-intern-open-source-software-compliance-shanghai/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit candidate language requirement stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2597,7 +2582,7 @@
       "published": "2026-11-24",
       "source": "SAP Careers",
       "url": "https://jobs.sap.com/en/jobs/744000162276319/sap-china-ixp-intern-generative-ai-developer/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Fluency in English is required for this role",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2613,7 +2598,7 @@
       "published": "2026-12-02",
       "source": "SAP Careers",
       "url": "https://jobs.sap.com/en/jobs/744000163894939/sap-ixp-intern-application-engineer-intern/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Fluency in spoken and written English is required for this role",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2629,7 +2614,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=AMXYep7qLegU1kGQ1V&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2644,7 +2629,7 @@
       "published": "Nov 05, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=QTD7WUhq3NVbWl1bW0&p=2",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2659,7 +2644,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=f28Qi19nnusQXQuNPs&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2674,7 +2659,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=Xa6DtJNhOusr2NpLhz&p=2",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2689,7 +2674,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=xIQl1fnltLKkhSM0VU&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2704,7 +2689,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=VxRVSyf3VyUZ8iZZtH&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2719,7 +2704,7 @@
       "published": "Nov 05, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=M7Vsra6F40TzNQvaxr&p=2",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2734,7 +2719,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=Ans1v3FVDzJXM8X9AX&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2749,7 +2734,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=1rJ8Cqkf3hizoNxWCL&p=2",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2764,7 +2749,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=9FSZLVGy8mcWENMW6P&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2779,7 +2764,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=Bqp7ID1ItLv9YLyPCF&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2794,7 +2779,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=6EJTIhZ7SHc14VXu9B&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2809,7 +2794,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=hf2U64phofj414CNVO&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2824,7 +2809,7 @@
       "published": "Nov 06, 2026",
       "source": "ChinaJob",
       "url": "https://www.chinajob.com/job/job-detail.php?jobid=9GUDQ3f5TD0YijeTJX&p=1",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
     },
@@ -2839,7 +2824,7 @@
       "published": "",
       "source": "Scantrust Careers",
       "url": "https://www.scantrust.com/job-postings/",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -2854,7 +2839,7 @@
       "published": "2026-12-02",
       "source": "Schneider Electric Careers",
       "url": "https://zhcareers-se.icims.com/jobs/140988/login",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -2869,7 +2854,7 @@
       "published": "2026-11-10",
       "source": "eChinacities",
       "url": "https://jobs.echinacities.com/jobchapter/1355127213",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -2900,7 +2885,7 @@
       "published": "",
       "source": "Siemens Careers",
       "url": "https://jobs.siemens.com.cn/siemens/position/detail?positionId=6b18d4555643cc5f6a5a0fef&recruitmentType=SOCIALRECRUITMENT",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -2915,7 +2900,7 @@
       "published": "2026-12-01",
       "source": "Siemens Healthineers Careers",
       "url": "https://jobs.siemens.com.cn/healthineers/position/detail?currentLang=zh_CN&positionId=6aa3a2447280da28da0799dd&recruitmentType=CAMPUSRECRUITMENT",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Strong spoken and written English communication skills explicitly required",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -2929,7 +2914,7 @@
       "mandarin": "maybe",
       "published": "2026-10-22",
       "source": "JobSiteChina",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "closes_on": "2026-12-21",
       "work_mode": "On-site",
       "url": "https://www.jobsitechina.com/jobs/employer-position-view.aspx?ID=6967",
@@ -2947,7 +2932,7 @@
       "published": "2026-11-20",
       "source": "Snowflake Careers",
       "url": "https://careers.snowflake.com/us/en/job/REQ21463/Staff-Cloud-Support-Engineer",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Strong written/verbal English communication krävs; ingen Mandarin anges.",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -3053,7 +3038,7 @@
       "application_status": "öppen",
       "company": "Stefanini North America and APAC",
       "id": "linkedin-4488123809",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "2026-12-02",
       "source": "LinkedIn",
@@ -3075,7 +3060,7 @@
       "published": "2026-12-03",
       "source": "Straumann Careers",
       "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL22857EXTERNALENGLOBAL/Senior-Software-Engineer-JAVA",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3090,7 +3075,7 @@
       "published": "",
       "source": "The Trade Desk Careers",
       "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5310375007",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3106,8 +3091,8 @@
       "source": "Michael Page",
       "url": "https://www.michaelpage.com.cn/en/job-detail/it-opsinfra-lead-trading-company/ref/jn-072026-7072808",
       "checked_at": "2026-12-09",
-      "application_status": "öppen",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "application_status": "okänd",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "traveloka-mj000477",
@@ -3120,7 +3105,7 @@
       "published": "2026-12-07",
       "source": "Traveloka Careers",
       "url": "https://careers.traveloka.com/jobs/mj000477-senior-backend-engineer-ai",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3135,7 +3120,7 @@
       "published": "2026-12-07",
       "source": "Traveloka Careers",
       "url": "https://careers.traveloka.com/jobs/mj000478-senior-backend-engineer-core",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3150,7 +3135,7 @@
       "published": "2026-12-04",
       "source": "Traveloka Careers",
       "url": "https://careers.traveloka.com/jobs/mj000475-senior-data-scientist-pricing",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3181,7 +3166,7 @@
       "published": "",
       "source": "WeRide Careers",
       "url": "https://jobs.lever.co/weride/d31d6d11-be09-4469-a361-2f31de92eafa",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "notes": "China-based role; Shanghai is one of the selected work locations. New-graduate eligibility requires expected graduation before December 2026.",
@@ -3198,7 +3183,7 @@
       "published": "",
       "source": "WeRide Careers",
       "url": "https://jobs.lever.co/weride/012d6448-fa8c-4a68-8767-d99f4d1b9bea",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "No explicit job-specific language requirement found",
       "notes": "China-based role; Shanghai is one of the selected work locations. New-graduate eligibility requires expected graduation before December 2026.",
@@ -3230,7 +3215,7 @@
       "published": "",
       "source": "Workstream Careers",
       "url": "https://job-boards.greenhouse.io/workstream/jobs/6279364004",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3245,7 +3230,7 @@
       "published": "2026-12-03",
       "source": "Workstream Careers",
       "url": "https://job-boards.greenhouse.io/workstream/jobs/6279354004",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "language_evidence": "Requires clear English communication for technical decisions and collaboration; Mandarin not stated",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
@@ -3255,7 +3240,7 @@
       "application_status": "öppen",
       "company": "Xsolla",
       "id": "xsolla-a90cb94a",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "",
       "source": "Xsolla Careers",
@@ -3271,7 +3256,7 @@
       "application_status": "öppen",
       "company": "Xsolla",
       "id": "xsolla-d1979d33",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "",
       "source": "Xsolla Careers",
@@ -3287,7 +3272,7 @@
       "application_status": "öppen",
       "company": "Xsolla",
       "id": "xsolla-e0816368",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "",
       "source": "Xsolla Careers",
@@ -3309,7 +3294,7 @@
       "published": "",
       "source": "Xsolla Careers",
       "url": "https://jobs.lever.co/xsolla/d9b3ab79-3dc4-47e4-98ac-57c06f44a355",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "application_status": "öppen",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
@@ -3318,7 +3303,7 @@
       "application_status": "öppen",
       "company": "Xsolla",
       "id": "xsolla-2cf1f27e",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Utveckling",
       "published": "",
       "source": "Xsolla Careers",
@@ -3337,13 +3322,13 @@
       "language_evidence": "Fluent English required; Chinese optional for international candidates. Annonsen medger heltid eller Kina-baserad hybridlösning.",
       "source": "LinkedIn",
       "role": "Ledning",
-      "application_status": "öppen",
+      "application_status": "okänd",
       "id": "linkedin-4491129415",
       "mandarin": "maybe",
       "checked_at": "2026-12-09",
       "url": "https://cn.linkedin.com/jobs/view/head-of-ai-%E2%80%94-yuwell-poctech-at-yuwell-global-4491129415",
       "english": "yes",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     }
   ]
 }
