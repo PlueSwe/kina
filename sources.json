@@ -19,6 +19,12 @@
       "enabled": true
     },
     {
+      "name": "JobSiteChina",
+      "url": "https://www.jobsitechina.com/JobsList.aspx",
+      "mode": "public-review",
+      "enabled": true
+    },
+    {
       "name": "HiredChina",
       "url": "https://cn.hiredchina.com/jobs",
       "mode": "public-review",

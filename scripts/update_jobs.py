@@ -181,6 +181,12 @@ def last_verified_is_stale(job):
         return True
     return date.today() - checked > timedelta(days=14)
 
+def closes_in_future(job):
+    try:
+        return date.fromisoformat(str(job.get("closes_on", ""))[:10]) >= date.today()
+    except ValueError:
+        return False
+
 def check_curated_job(job):
     """Keep a curated listing only while its source still appears open.
 
@@ -196,6 +202,11 @@ def check_curated_job(job):
     except requests.RequestException as exc:
         status = getattr(getattr(exc, "response", None), "status_code", None)
         if status in {404, 410}:
+            if job.get("source") == "JobSiteChina" and closes_in_future(job):
+                item = dict(job)
+                item["application_status"] = "okänd"
+                item["verification"] = "JobSiteChina blockerade kontrollen trots att annonsens angivna sista ansökningsdag inte passerat"
+                return item
             return None
         if last_verified_is_stale(job):
             return None
@@ -204,6 +215,11 @@ def check_curated_job(job):
         item["verification"] = "Källan kunde inte nås; försöker igen nästa körning"
         return item
     if response.status_code in {404, 410}:
+        if job.get("source") == "JobSiteChina" and closes_in_future(job):
+            item = dict(job)
+            item["application_status"] = "okänd"
+            item["verification"] = "JobSiteChina blockerade kontrollen trots att annonsens angivna sista ansökningsdag inte passerat"
+            return item
         return None
     text = BeautifulSoup(response.text, "html.parser").get_text(" ", strip=True)
     if CLOSED.search(text):
