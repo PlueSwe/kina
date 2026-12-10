@@ -40,8 +40,8 @@ def language_fit(text):
 
 def swedish_fit(text):
     t = text.lower()
-    required = r"(?:fluent|proficient|native|professional|excellent|full professional)\s+(?:in\s+)?swedish|swedish\s+(?:is\s+)?(?:required|mandatory)|fluency\s+in\s+swedish|swedish\s+language\s+(?:is\s+)?required"
-    optional = r"swedish.{0,35}(?:preferred|a plus|nice to have|merit|advantage)|(?:preferred|a plus|nice to have).{0,35}swedish|swedish is optional|swedish not required|no swedish required"
+    required = r"(?:fluent|proficient|native|professional|excellent|full professional)\s+(?:in\s+)?swedish|swedish\s+(?:is\s+)?(?:required|mandatory)|fluency\s+in\s+swedish|swedish\s+language\s+(?:is\s+)?required|瑞典语.{0,12}(?:流利|精通|必须|要求|熟练)|(?:流利|精通|熟练).{0,8}瑞典语"
+    optional = r"swedish.{0,35}(?:preferred|a plus|nice to have|merit|advantage)|(?:preferred|a plus|nice to have).{0,35}swedish|swedish is optional|swedish not required|no swedish required|瑞典语.{0,12}(?:优先|加分|可选)"
     if re.search(required, t): return "yes"
     if re.search(optional, t): return "no"
     return "maybe"
@@ -141,21 +141,32 @@ def collect_swedcham_swedish_jobs():
         for a in soup.select('a[href*="/jobs/"]'):
             href = a.get("href", "")
             if not href.startswith("/jobs/") or href == "/jobs": continue
-            card = a.find_parent("div", class_="row")
-            card_text = card.get_text(" ", strip=True) if card else a.get_text(" ", strip=True)
+            card_text = ""
+            node = a
+            for _ in range(8):
+                node = node.parent
+                if not node: break
+                candidate = node.get_text(" ", strip=True)
+                if re.search(r"\b(?:\d+\s+(?:hours?|days?|weeks?|months?|years?)\s+ago|today|yesterday)\b", candidate, re.I):
+                    card_text = candidate
+                    break
             # SwedCham removes job ads one month after publication; old search-index remnants are excluded.
-            if re.search(r"\b(?:\d+\s+months? ago|\d+\s+years? ago)\b", card_text, re.I): continue
+            age = re.search(r"\b(\d+)\s+(hours?|days?|weeks?|months?|years?)\s+ago\b", card_text, re.I)
+            if not age and not re.search(r"\b(?:today|yesterday)\b", card_text, re.I): continue
+            if age:
+                amount, unit = int(age.group(1)), age.group(2).lower()
+                age_days = amount / 24 if unit.startswith("hour") else amount if unit.startswith("day") else amount * 7 if unit.startswith("week") else 31
+                if age_days > 30: continue
             title = a.get_text(" ", strip=True)
-            if not title: continue
+            if not title or not TECH.search(title) or NON_IT.search(title): continue
             url = urljoin("https://www.swedcham.cn", href)
             try:
                 detail = BeautifulSoup(get(url), "html.parser").get_text(" ", strip=True)
             except requests.RequestException:
                 continue
             if CLOSED.search(detail) or swedish_fit(detail) != "yes": continue
-            if not re.search(r"software|developer|development|\bIT\b|data|digital|technology|technolog|network|cyber|cloud|engineer|AI|algorithm|system", title + " " + detail, re.I): continue
             slug = href.rstrip("/").rsplit("/", 1)[-1]
-            evidence = re.search(r".{0,70}(?:Swedish|Sweden).{0,70}", detail, re.I)
+            evidence = re.search(r"(?:fluent|proficient|native|professional|excellent|full professional)\s+(?:in\s+)?swedish|swedish\s+(?:is\s+)?(?:required|mandatory)|fluency\s+in\s+swedish|swedish\s+language\s+(?:is\s+)?required|瑞典语.{0,12}(?:流利|精通|必须|要求|熟练)|(?:流利|精通|熟练).{0,8}瑞典语", detail, re.I)
             en, cn = language_fit(detail)
             item = {"id":"swedcham-"+slug,"title":title,"company":"SwedCham-listed employer","role":role_from_title(title),"english":en,"mandarin":cn,"swedish":"yes","work_mode":"Okänd","published":"","source":"SwedCham Job Portal","url":url,"application_status":"öppen","checked_at":datetime.now(timezone.utc).date().isoformat(),"language_evidence":("Annonsen anger: " + evidence.group(0).strip()) if evidence else "Annonsen anger svenska som språkkrav.","verification":"Nylig annons på SwedCham Job Portal; originaltexten kräver svenska."}
             found[item["id"]] = item
