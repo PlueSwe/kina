@@ -38,6 +38,34 @@ def language_fit(text):
     cn = "yes" if re.search(r"(fluent|proficient|native).{0,30}(mandarin|chinese)|(?:mandarin|chinese).{0,30}(required|fluent|proficient)|普通话.{0,20}(流利|必须|熟练)", t) else ("no" if re.search(r"mandarin.{0,30}(not required|not necessary)|chinese.{0,30}(not required|not necessary)", t) else "maybe")
     return en, cn
 
+def job_ad_text(html):
+    """Extract visible job-ad copy without site navigation and page chrome."""
+    soup = BeautifulSoup(html, "html.parser")
+    for node in soup.select("script, style, noscript, nav, header, footer, aside, form, button, svg, iframe, [role='navigation']"):
+        node.decompose()
+    selectors = (
+        '[itemprop="description"]', '[class*="job-description"]', '[id*="job-description"]',
+        '[class*="job_detail"]', '[class*="job-detail"]', '[id*="job-detail"]',
+        '[class*="job-content"]', '[id*="job-content"]',
+    )
+    for selector in selectors:
+        candidates = [node.get_text(" ", strip=True) for node in soup.select(selector)]
+        candidates = [text for text in candidates if len(text) >= 80]
+        if candidates:
+            return max(candidates, key=len)
+    for selector in ("article", "main"):
+        candidates = [node.get_text(" ", strip=True) for node in soup.select(selector)]
+        candidates = [text for text in candidates if len(text) >= 80]
+        if candidates:
+            return max(candidates, key=len)
+    return soup.get_text(" ", strip=True)
+
+def is_chinese_dominant_ad(text):
+    """True only when Han characters make up a majority of ad text."""
+    han = len(re.findall(r"[\u3400-\u4dbf\u4e00-\u9fff]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    return han >= 40 and han > latin
+
 def swedish_fit(text):
     t = text.lower()
     required = r"(?:fluent|proficient|native|professional|excellent|full professional)\s+(?:in\s+)?swedish|swedish\s+(?:is\s+)?(?:required|mandatory)|fluency\s+in\s+swedish|swedish\s+language\s+(?:is\s+)?required|瑞典语.{0,12}(?:流利|精通|必须|要求|熟练)|(?:流利|精通|熟练).{0,8}瑞典语"
@@ -86,7 +114,10 @@ def collect_chinajob():
             job = {"id":"chinajob-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":en,"mandarin":cn,"swedish":"maybe","work_mode":"Okänd","published":date_match.group(1) if date_match else "","source":"ChinaJob","url":url}
             # Read original ad text; mark only explicit language requirements.
             try:
-                detail = BeautifulSoup(get(url), "html.parser").get_text(" ", strip=True)
+                detail_html = get(url)
+                detail = job_ad_text(detail_html)
+                if is_chinese_dominant_ad(detail):
+                    continue
                 if CLOSED.search(detail):
                     continue
                 job["english"], job["mandarin"] = language_fit(detail)
@@ -197,6 +228,9 @@ def check_curated_job(job):
     url = job.get("url", "")
     if not url.startswith("https://"):
         return None
+    evidence = str(job.get("language_evidence", "")).lower()
+    if "annonsen är på kinesiska" in evidence or "job ad is in chinese" in evidence:
+        return None
     try:
         response = requests.get(url, headers=HEADERS, timeout=18, allow_redirects=True)
     except requests.RequestException as exc:
@@ -221,7 +255,9 @@ def check_curated_job(job):
             item["verification"] = "JobSiteChina blockerade kontrollen trots att annonsens angivna sista ansökningsdag inte passerat"
             return item
         return None
-    text = BeautifulSoup(response.text, "html.parser").get_text(" ", strip=True)
+    text = job_ad_text(response.text)
+    if is_chinese_dominant_ad(text):
+        return None
     if CLOSED.search(text):
         return None
     item = dict(job)
