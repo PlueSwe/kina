@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T20:08:34+01:00",
-  "count": 198,
+  "updated_at": "2026-12-10T07:47:36+01:00",
+  "count": 201,
   "jobs": [
     {
       "id": "abb-JR00046191",
@@ -2878,6 +2878,54 @@
       "checked_at": "2026-12-09",
       "url": "https://cn.linkedin.com/jobs/view/head-of-ai-%E2%80%94-yuwell-poctech-at-yuwell-global-4491129415",
       "english": "yes"
+    },
+    {
+      "id": "amazon-10623400",
+      "title": "API Support Engineer, Amazon Ads API Developer Support Engineering",
+      "company": "Amazon",
+      "role": "Support / IT-drift",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "2026-12-08",
+      "source": "Amazon Jobs",
+      "url": "https://www.amazon.jobs/en/jobs/10623400/api-support-engineer-amazon-ads-api-developer-support-engineering",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
+      "language_evidence": "Annonsen är på engelska. Språkkrav för engelska eller mandarin anges inte i kvalifikationerna.",
+      "verification": "Arbetsgivarens sida visar annonsen och Apply Now; uppdaterad 2026-12-10."
+    },
+    {
+      "id": "cargill-335763",
+      "title": "Senior Software Engineering - Ag & Trading",
+      "company": "Cargill",
+      "role": "Utveckling",
+      "english": "maybe",
+      "mandarin": "maybe",
+      "work_mode": "Okänd",
+      "published": "",
+      "source": "Cargill Careers",
+      "url": "https://jobs.cargill.com/job/Shanghai-Senior-Software-Engineering-Ag-%26amp%3B-Trading-Shan-200031/1375431857/",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
+      "language_evidence": "Originalannonsen saknar uttryckligt språkkrav. Annonsen är på engelska.",
+      "verification": "Arbetsgivarens sida visar Apply now och Shanghai som plats; kontrollerad 2026-12-10."
+    },
+    {
+      "id": "scania-senior-manager-it-local-project",
+      "title": "Senior Manager IT - Scania Local Project",
+      "company": "Scania Sales China",
+      "role": "Ledning",
+      "english": "yes",
+      "mandarin": "maybe",
+      "work_mode": "På plats",
+      "published": "",
+      "source": "Scania Careers",
+      "url": "https://www.scania.com/cn/zh_cn/home/about-scania/career/available-positions/Senior-Manager-IT-Scania-Local-Project.html",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
+      "language_evidence": "Annonsen kräver flytande engelska. Mandarin nämns inte.",
+      "verification": "Arbetsgivarens sida beskriver personalansvar, rekrytering och ledning av IT-team samt anger ansökan via e-post; ingen sista ansökningsdag anges."
     }
   ]
 }
