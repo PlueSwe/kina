@@ -11,6 +11,7 @@ DATA = ROOT / "site" / "jobs.json"
 CURATED = ROOT / "curated_jobs.json"
 CHINAJOB = "https://www.chinajob.com/job/index.php?l=Shanghai&m=s&p={}"
 SMART = "https://www.smartshanghai.com/jobs/list/?page={}"
+SWEDCHAM_JOBS = "https://www.swedcham.cn/jobs"
 HEADERS = {"User-Agent": "KinaShanghaiJobs/1.0 (+https://techcareer.se/kina/)"}
 TECH = re.compile(r"software|algorithm|data |\bAI\b|devops|cyber|\bSOC\b|digital system|cloud|\bIT\b|robot|scenario test|model training|connectivity", re.I)
 NON_IT = re.compile(r"solution manager|voice director|locali[sz]ation|translator|translation evaluator|marketing|sales|business development", re.I)
@@ -37,6 +38,14 @@ def language_fit(text):
     cn = "yes" if re.search(r"(fluent|proficient|native).{0,30}(mandarin|chinese)|(?:mandarin|chinese).{0,30}(required|fluent|proficient)|普通话.{0,20}(流利|必须|熟练)", t) else ("no" if re.search(r"mandarin.{0,30}(not required|not necessary)|chinese.{0,30}(not required|not necessary)", t) else "maybe")
     return en, cn
 
+def swedish_fit(text):
+    t = text.lower()
+    required = r"(?:fluent|proficient|native|professional|excellent|full professional)\s+(?:in\s+)?swedish|swedish\s+(?:is\s+)?(?:required|mandatory)|fluency\s+in\s+swedish|swedish\s+language\s+(?:is\s+)?required"
+    optional = r"swedish.{0,35}(?:preferred|a plus|nice to have|merit|advantage)|(?:preferred|a plus|nice to have).{0,35}swedish|swedish is optional|swedish not required|no swedish required"
+    if re.search(required, t): return "yes"
+    if re.search(optional, t): return "no"
+    return "maybe"
+
 def get(url):
     r = requests.get(url, headers=HEADERS, timeout=25)
     r.raise_for_status()
@@ -45,13 +54,17 @@ def get(url):
 
 def collect_chinajob():
     found = {}
-    for page in range(1, 13):
-        html = get(CHINAJOB.format(page))
-        soup = BeautifulSoup(html, "html.parser")
+    first_soup = BeautifulSoup(get(CHINAJOB.format(1)), "html.parser")
+    page_numbers = [int(a.get_text(strip=True)) for a in first_soup.select('a[href*="p="]') if a.get_text(strip=True).isdigit()]
+    last_page = max(page_numbers, default=1)
+    if last_page > 200:
+        raise RuntimeError(f"ChinaJob pagination unexpectedly reports {last_page} pages; refusing a partial scan")
+    for page in range(1, last_page + 1):
+        soup = first_soup if page == 1 else BeautifulSoup(get(CHINAJOB.format(page)), "html.parser")
         cards = soup.select(".cj-job-item")
         if not cards:
             if page == 1: raise RuntimeError("ChinaJob markup changed: no job cards")
-            break
+            raise RuntimeError(f"ChinaJob page {page}/{last_page} has no job cards; refusing to treat a partial scan as complete")
         for card in cards:
             title_el = card.select_one(".job-title")
             main = card.select_one(".cj-job-item-left[onclick]")
@@ -70,13 +83,14 @@ def collect_chinajob():
             if not ident: continue
             date_match = re.search(r"Posted on ([A-Z][a-z]+ \d{1,2}, \d{4})", post.get_text(" ", strip=True) if post else "")
             en, cn = language_fit(title)
-            job = {"id":"chinajob-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":en,"mandarin":cn,"work_mode":"Okänd","published":date_match.group(1) if date_match else "","source":"ChinaJob","url":url}
+            job = {"id":"chinajob-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":en,"mandarin":cn,"swedish":"maybe","work_mode":"Okänd","published":date_match.group(1) if date_match else "","source":"ChinaJob","url":url}
             # Read original ad text; mark only explicit language requirements.
             try:
                 detail = BeautifulSoup(get(url), "html.parser").get_text(" ", strip=True)
                 if CLOSED.search(detail):
                     continue
                 job["english"], job["mandarin"] = language_fit(detail)
+                job["swedish"] = swedish_fit(detail)
                 job["checked_at"] = datetime.now(timezone.utc).date().isoformat()
                 job["application_status"] = "öppen"
                 job["verification"] = "Annonsens originaltext är åtkomlig och saknar stängningsmarkering"
@@ -88,6 +102,7 @@ def collect_chinajob():
                 job["verification"] = "Originalannonsen kunde inte nås; listningen provas igen nästa körning"
             found[job["id"]] = job
         time.sleep(0.25)
+    print(f"ChinaJob: scanned all {last_page} Shanghai result pages; {len(found)} eligible IT ads found")
     return found
 
 def collect_smartshanghai():
@@ -103,10 +118,48 @@ def collect_smartshanghai():
             url = urljoin("https://www.smartshanghai.com", a.get("href", ""))
             ident = re.search(r"/(\d+)$", url)
             if not ident: continue
-            job = {"id":"smartshanghai-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":"maybe","mandarin":"maybe","work_mode":"Okänd","published":"","source":"SmartShanghai","url":url}
+            job = {"id":"smartshanghai-"+ident.group(1),"title":title,"company":company,"role":role_from_title(title),"english":"maybe","mandarin":"maybe","swedish":"maybe","work_mode":"Okänd","published":"","source":"SmartShanghai","url":url}
             active = check_curated_job(job)
             if active:
                 found[active["id"]] = active
+    return found
+
+def collect_swedcham_swedish_jobs():
+    """Find recent Shanghai IT ads in SwedCham's public portal that explicitly require Swedish."""
+    found = {}
+    try:
+        first_soup = BeautifulSoup(get(SWEDCHAM_JOBS), "html.parser")
+    except requests.RequestException as exc:
+        print(f"SwedCham: source unavailable ({exc}); continuing with remaining sources")
+        return found
+    pages = [int(a.get_text(strip=True)) for a in first_soup.select('a[href*="page="]') if a.get_text(strip=True).isdigit()]
+    last_page = max(pages, default=1)
+    if last_page > 50:
+        raise RuntimeError(f"SwedCham pagination unexpectedly reports {last_page} pages; refusing a partial scan")
+    for page in range(1, last_page + 1):
+        soup = first_soup if page == 1 else BeautifulSoup(get(f"{SWEDCHAM_JOBS}?page={page}"), "html.parser")
+        for a in soup.select('a[href*="/jobs/"]'):
+            href = a.get("href", "")
+            if not href.startswith("/jobs/") or href == "/jobs": continue
+            card = a.find_parent("div", class_="row")
+            card_text = card.get_text(" ", strip=True) if card else a.get_text(" ", strip=True)
+            # SwedCham removes job ads one month after publication; old search-index remnants are excluded.
+            if re.search(r"\b(?:\d+\s+months? ago|\d+\s+years? ago)\b", card_text, re.I): continue
+            title = a.get_text(" ", strip=True)
+            if not title: continue
+            url = urljoin("https://www.swedcham.cn", href)
+            try:
+                detail = BeautifulSoup(get(url), "html.parser").get_text(" ", strip=True)
+            except requests.RequestException:
+                continue
+            if CLOSED.search(detail) or swedish_fit(detail) != "yes": continue
+            if not re.search(r"software|developer|development|\bIT\b|data|digital|technology|technolog|network|cyber|cloud|engineer|AI|algorithm|system", title + " " + detail, re.I): continue
+            slug = href.rstrip("/").rsplit("/", 1)[-1]
+            evidence = re.search(r".{0,70}(?:Swedish|Sweden).{0,70}", detail, re.I)
+            en, cn = language_fit(detail)
+            item = {"id":"swedcham-"+slug,"title":title,"company":"SwedCham-listed employer","role":role_from_title(title),"english":en,"mandarin":cn,"swedish":"yes","work_mode":"Okänd","published":"","source":"SwedCham Job Portal","url":url,"application_status":"öppen","checked_at":datetime.now(timezone.utc).date().isoformat(),"language_evidence":("Annonsen anger: " + evidence.group(0).strip()) if evidence else "Annonsen anger svenska som språkkrav.","verification":"Nylig annons på SwedCham Job Portal; originaltexten kräver svenska."}
+            found[item["id"]] = item
+    print(f"SwedCham: scanned {last_page} job portal pages; {len(found)} recent Shanghai IT ads explicitly require Swedish")
     return found
 
 def last_verified_is_stale(job):
@@ -161,11 +214,14 @@ def check_curated_job(job):
     else:
         item["application_status"] = "öppen"
         item["verification"] = "Källsidan svarar och annonsen saknar stängningsmarkering"
+        item["swedish"] = swedish_fit(text)
     return item
 
 def collect_manual_active(jobs):
     # The independent public and employer listings are checked directly once
     # per scheduled run. A small worker pool avoids bursts against any site.
+    for job in jobs:
+        job.setdefault("swedish", "maybe")
     with ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(check_curated_job, jobs))
     return {job["url"]: job for job in results if job}
@@ -178,6 +234,7 @@ def main():
     # silently empties the published page.
     feeds.update(collect_chinajob())
     feeds.update(collect_smartshanghai())
+    feeds.update(collect_swedcham_swedish_jobs())
     manual = collect_manual_active(curated_data.get("jobs", []))
     if len(feeds) + len(manual) < 8:
         raise RuntimeError(f"Only {len(feeds) + len(manual)} eligible ads found; preserving previous page data")

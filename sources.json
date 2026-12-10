@@ -133,6 +133,12 @@
       "enabled": true
     },
     {
+      "name": "SwedCham Job Portal",
+      "url": "https://www.swedcham.cn/jobs",
+      "mode": "public-review",
+      "enabled": true
+    },
+    {
       "name": "European Chamber of Commerce in China",
       "url": "https://www.europeanchamber.com.cn/en/job_opportunities",
       "mode": "public-review",
