@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T07:33:24+00:00",
-  "count": 234,
+  "updated_at": "2026-12-10T07:54:31+00:00",
+  "count": 232,
   "sources_checked": [
     "ABB Careers",
     "AMD Careers",
@@ -30,7 +30,6 @@
     "KLA Careers",
     "Kong Careers (Ashby)",
     "LinkedIn",
-    "LinkedIn / Hays",
     "Logitech Careers",
     "MSD Careers",
     "Michael Page",
@@ -315,11 +314,11 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/zh-cn/details/200697202-3715/machine-learning-engineer-ai-search-knowledge-platform?team=MLAI",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "English-language listing",
       "swedish": "maybe",
-      "verification": "Källan kunde inte nås; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "apple-200685348",
@@ -673,11 +672,11 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200696582-3715/software-engineer-data-services-is-t-ai-data-platforms",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "language_evidence": "No explicit job-specific language requirement found",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan kunde inte nås; försöker igen nästa körning"
     },
     {
       "id": "apple-200698668-3715",
@@ -690,11 +689,11 @@
       "published": "",
       "source": "Apple Careers",
       "url": "https://jobs.apple.com/en-us/details/200698668-3715/software-engineer-is-t-ai-data-platforms?team=CORSV",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "language_evidence": "English-language listing",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan kunde inte nås; försöker igen nästa körning"
     },
     {
       "id": "apple-200688133-3715",
@@ -1516,13 +1515,14 @@
       "role": "Arkitektur",
       "english": "maybe",
       "mandarin": "maybe",
+      "swedish": "maybe",
       "work_mode": "Okänd",
       "published": "",
       "source": "SmartShanghai",
       "url": "https://www.smartshanghai.com/jobs/it-and-web/22708",
       "checked_at": "2026-12-10",
-      "application_status": "okänd",
-      "verification": "SmartShanghai-listan svarade inte; annonsen visas tillfälligt som okänd och provas igen nästa körning"
+      "application_status": "öppen",
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "smartshanghai-22706",
@@ -1531,13 +1531,14 @@
       "role": "AI / algoritmer",
       "english": "maybe",
       "mandarin": "maybe",
+      "swedish": "maybe",
       "work_mode": "Okänd",
       "published": "",
       "source": "SmartShanghai",
       "url": "https://www.smartshanghai.com/jobs/it-and-web/22706",
       "checked_at": "2026-12-10",
-      "application_status": "okänd",
-      "verification": "SmartShanghai-listan svarade inte; annonsen visas tillfälligt som okänd och provas igen nästa körning"
+      "application_status": "öppen",
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "google-95046224276529862",
@@ -1600,10 +1601,10 @@
       "published": "2026-12-08",
       "source": "Intel Careers",
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "intel-JR0289345",
@@ -1819,22 +1820,6 @@
       "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
-      "id": "hays-retail-it-project-manager-4496265735",
-      "title": "Retail IT Project Manager",
-      "company": "Konfidentiell arbetsgivare",
-      "role": "IT-projektledning",
-      "english": "yes",
-      "mandarin": "maybe",
-      "work_mode": "Okänt",
-      "published": "",
-      "source": "LinkedIn / Hays",
-      "url": "https://cn.linkedin.com/jobs/view/retail-it-project-manager-at-hays-4496265735",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
-      "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
-    },
-    {
       "id": "michaelpage-jn-032025-6684669",
       "title": "Software Engineer – AI Vision Systems",
       "company": "Konfidentiell arbetsgivare",
@@ -1911,27 +1896,11 @@
       "published": "2026-12-09",
       "source": "Logitech Careers",
       "url": "https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Shanghai-China/Sr-Software-Engineer--Cloud-_148913",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
+      "checked_at": "2026-12-10",
+      "application_status": "öppen",
       "language_evidence": "Fluent written English is explicitly required; Mandarin not stated",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
-    },
-    {
-      "id": "logitech-sr-software-engineer-frontend-4485037711",
-      "title": "Sr. Software Engineer | Front-end (Contractor)",
-      "company": "Logitech",
-      "role": "Utveckling",
-      "english": "yes",
-      "mandarin": "maybe",
-      "work_mode": "Okänt",
-      "published": "",
-      "source": "LinkedIn",
-      "url": "https://cn.linkedin.com/jobs/view/sr-software-engineer-front-end-contractor-at-%E7%BD%97%E6%8A%80%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4485037711",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
-      "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "microsoft-1970393557046969",
@@ -2000,10 +1969,10 @@
     },
     {
       "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Engineer--Infrastructure-Service_R412456-1",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "company": "MSD",
       "id": "msd-R412456",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Plattform",
       "published": "2026-11-10",
       "source": "MSD Careers",
@@ -2013,14 +1982,14 @@
       "work_mode": "Okänd",
       "mandarin": "maybe",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "url": "https://cn.linkedin.com/jobs/view/associate-staff-engineer-qa-at-nagarro-4498485712",
-      "application_status": "okänd",
+      "application_status": "öppen",
       "company": "Nagarro",
       "id": "linkedin-4498485712",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "role": "Kvalitet/Test",
       "published": "2026-12-08",
       "source": "LinkedIn",
@@ -2030,7 +1999,7 @@
       "work_mode": "Okänd",
       "mandarin": "maybe",
       "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
+      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
     },
     {
       "id": "nvidia-JR2030709",
@@ -2208,10 +2177,10 @@
       "published": "",
       "source": "NVIDIA Careers",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Multi-Agent-Systems---2027_JR2027701-1",
-      "checked_at": "2026-12-10",
-      "application_status": "öppen",
+      "checked_at": "2026-12-09",
+      "application_status": "okänd",
       "swedish": "maybe",
-      "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "nvidia-JR2016884",
@@ -2405,22 +2374,6 @@
       "application_status": "öppen",
       "swedish": "maybe",
       "verification": "Källsidan svarar och annonsen saknar stängningsmarkering"
-    },
-    {
-      "id": "qualcomm-4417893261",
-      "title": "GenAI Software Engineer",
-      "company": "Qualcomm",
-      "role": "AI / algoritmer",
-      "english": "maybe",
-      "mandarin": "maybe",
-      "work_mode": "Okänd",
-      "published": "",
-      "source": "Qualcomm Careers (LinkedIn)",
-      "url": "https://cn.linkedin.com/jobs/view/genai-software-engineer-at-qualcomm-4417893261",
-      "checked_at": "2026-12-09",
-      "application_status": "okänd",
-      "swedish": "maybe",
-      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "qualcomm-4436807296",
@@ -3567,6 +3520,23 @@
       "language_evidence": "No job-specific language requirement stated",
       "swedish": "maybe",
       "verification": "Källan kunde inte nås; försöker igen nästa körning"
+    },
+    {
+      "url": "https://cn.linkedin.com/jobs/view/full-stack-software-engineer-at-stefanini-north-america-and-apac-4488123809",
+      "application_status": "okänd",
+      "company": "Stefanini North America and APAC",
+      "id": "linkedin-4488123809",
+      "checked_at": "2026-12-09",
+      "role": "Utveckling",
+      "published": "2026-12-02",
+      "source": "LinkedIn",
+      "language_evidence": "English is the working language; no Mandarin requirement found.",
+      "title": "Full Stack Software Engineer",
+      "english": "yes",
+      "work_mode": "Okänd",
+      "mandarin": "maybe",
+      "swedish": "maybe",
+      "verification": "Källan svarade HTTP 429; försöker igen nästa körning"
     },
     {
       "id": "straumann-senior-software-engineer-java",
