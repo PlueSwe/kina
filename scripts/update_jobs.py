@@ -233,7 +233,16 @@ def main():
     # Require both feeds to load before replacing data, so an outage never
     # silently empties the published page.
     feeds.update(collect_chinajob())
-    feeds.update(collect_smartshanghai())
+    try:
+        feeds.update(collect_smartshanghai())
+    except requests.RequestException as exc:
+        print(f"SmartShanghai: source unavailable ({exc}); preserving recent saved listings as unverified")
+        for job in prior.get("jobs", []):
+            if job.get("source") == "SmartShanghai" and not last_verified_is_stale(job):
+                item = dict(job)
+                item["application_status"] = "okänd"
+                item["verification"] = "SmartShanghai-listan svarade inte; annonsen visas tillfälligt som okänd och provas igen nästa körning"
+                feeds[item.get("id", item.get("url"))] = item
     feeds.update(collect_swedcham_swedish_jobs())
     manual = collect_manual_active(curated_data.get("jobs", []))
     if len(feeds) + len(manual) < 8:
